@@ -1,0 +1,1 @@
+<%@ Application Codebehind="Global.asax.cs" Inherits="Live_by_AI_Server.MvcApplication" Language="C#" %>
